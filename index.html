@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Briefing de contenido</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="13 preguntas para armar tu plan de contenido y su presupuesto.">
+<meta property="og:title" content="Briefing de contenido">
+<meta property="og:description" content="13 preguntas para armar tu plan de contenido y su presupuesto.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://niconania.github.io/briefing-negrofarto-group/img/og.jpg">
+<meta name="theme-color" content="#0F0F0F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f0f0f'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23b8751e'/%3E%3C/svg%3E">
+<style>
+:root{--oscuro:#0F0F0F;--crema:#FAF8F5;--ambar:#B8751E;--ambar-texto:#8F5710;--texto:#1A1A1A;--claro:#F7F5F1;--gris:#6B6762;--borde:#918B82;--linea:rgba(0,0,0,.12);color-scheme:light}
+*{box-sizing:border-box;min-width:0;touch-action:manipulation}
+[hidden],.pdf{display:none!important}
+html{scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--crema);color:var(--texto);font:17px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}
+h1,h2{font-weight:400;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(40px,6.2vw,76px)}
+h2{font-size:clamp(30px,3.6vw,42px)}
+h3{font-size:22px;line-height:1.25;text-wrap:balance}
+.ancho{width:100%;max-width:1120px;margin:auto;padding-left:max(22px,env(safe-area-inset-left));padding-right:max(22px,env(safe-area-inset-right))}
+.etiqueta{color:var(--ambar-texto);font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.nota{color:var(--gris);font-size:16px}
+
+/* Portada */
+.portada{background:var(--oscuro);color:var(--claro);padding-top:env(safe-area-inset-top)}
+.portada .ancho{min-height:min(100svh,860px);display:flex;flex-direction:column;padding-block:28px 32px}
+.portada .cabeza{display:flex;justify-content:space-between;gap:16px;color:#C98631;font-size:13px;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid rgba(255,255,255,.18);padding-bottom:16px}
+.portada .centro{flex:1;display:flex;flex-direction:column;justify-content:center;gap:22px;padding-block:40px}
+.portada .centro p{max-width:40em;color:#C4C0B9}
+.portada .firma{color:#A8A49D;font-size:15px}
+.portada .firma b{display:block;color:var(--claro);font-weight:400}
+.boton{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border:1px solid var(--claro);border-radius:6px;background:var(--claro);color:var(--oscuro);font:700 17px/1.2 "Helvetica Neue",Helvetica,Arial,sans-serif;text-decoration:none;cursor:pointer}
+.boton.linea{background:none;color:var(--claro)}
+.portada .boton{align-self:flex-start;margin-top:6px}
+
+/* Lo que ya está anotado */
+.anotado{padding-block:64px 56px;display:grid;gap:28px}
+.anotado ul{list-style:none}
+.anotado li{position:relative;padding:14px 0 14px 28px;border-top:1px solid var(--linea)}
+.anotado li::before{content:"—";position:absolute;left:0;color:var(--ambar)}
+
+/* Barra de avance */
+.barra{position:sticky;top:0;z-index:5;background:var(--crema);border-bottom:1px solid var(--linea);padding-top:env(safe-area-inset-top)}
+.barra .ancho{display:flex;justify-content:space-between;align-items:center;min-height:50px;font-size:15px}
+.barra a{display:flex;align-items:center;min-height:50px;color:var(--texto);font-weight:700;text-underline-offset:4px}
+.barra i{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:var(--ambar)}
+
+/* Preguntas */
+.parte{padding-top:56px}
+.q{padding-block:36px;border-top:1px solid var(--linea);display:grid;gap:20px}
+.parte+.q{border:0;padding-top:20px}
+.q header{display:grid;gap:6px;align-content:start}
+.q h3{display:flex;gap:12px}
+.q h3 b{flex:none;color:var(--ambar-texto);font-weight:400}
+.r,.r [data-g]{display:grid;gap:14px;align-content:start}
+.r>[data-g]+[data-g]{margin-top:8px}
+.s{font-size:16px;font-weight:700;line-height:1.35}
+.s small{display:block;color:var(--gris);font-size:15px;font-weight:400}
+.ops{display:flex;flex-wrap:wrap;gap:8px}
+.ops.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ops.largas{display:grid}
+.op{position:relative;display:flex}
+.op input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.op>span{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:46px;padding:9px 16px;border:1px solid var(--borde);border-radius:6px;background:#fff;font-size:16px;line-height:1.25}
+.op small{color:var(--gris);font-size:14px;overflow-wrap:anywhere}
+.op input:checked+span{background:var(--oscuro);border-color:var(--oscuro);color:var(--claro)}
+.op input:checked+span small{color:#C4C0B9}
+.op input:disabled{cursor:default}
+.op input:disabled+span{color:#8A857D;border-color:#CFC9C0}
+.op input:focus-visible+span,a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--ambar);outline-offset:2px}
+
+/* Una sola opción por fila */
+.uno{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+.uno .op>span{align-items:center;padding-inline:3px;text-align:center;font-size:15px;border-radius:0;margin-left:-1px}
+.uno .op:first-child>span{border-radius:6px 0 0 6px;margin-left:0}
+.uno .op:last-child>span{border-radius:0 6px 6px 0}
+.uno .op input:focus-visible{z-index:1}
+
+/* Imágenes */
+.fotos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+.foto{position:relative;display:block;cursor:pointer}
+.foto input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.foto img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px;background:#e6e2db}
+.foto span{display:block;padding:9px 2px 0;font-size:16px;font-weight:700;line-height:1.25}
+.foto small{display:block;color:var(--gris);font-size:14px;font-weight:400}
+.foto::after{content:"";position:absolute;top:10px;right:10px;width:30px;height:30px;border:2px solid #fff;border-radius:50%;background:rgba(15,15,15,.45);pointer-events:none}
+.foto:has(:checked) img{outline:4px solid var(--oscuro);outline-offset:-1px}
+.foto:has(:checked)::after{background:var(--oscuro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m7 13.5 4 4 8-9'/%3E%3C/svg%3E") center/26px no-repeat}
+.foto:has(:focus-visible) img{outline:4px solid var(--ambar);outline-offset:2px}
+
+/* Piezas */
+.pieza{padding:18px;border:1px solid var(--linea);border-radius:6px;background:#fff}
+.r>.pieza+.pieza{margin-top:0}
+.pieza .si{display:none;border-top:1px solid var(--linea);margin-top:4px;padding-top:16px;gap:18px}
+.pieza:has(input[value="Sí"]:checked) .si{display:grid}
+.otra{display:none!important}
+[data-g]:has(input[data-otra]:checked)>.otra{display:grid!important}
+
+/* Campos de texto */
+.campo{display:grid;gap:7px;font-size:16px}
+.campo input,.campo textarea{width:100%;min-height:50px;padding:12px 14px;border:1px solid var(--borde);border-radius:6px;background:#fff;color:var(--texto);font:16px/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-appearance:none;appearance:none}
+.campo textarea{min-height:104px;resize:vertical;display:block}
+.campo ::placeholder{color:var(--gris);opacity:1}
+.campo :focus{outline:3px solid var(--ambar);outline-offset:0;border-color:transparent}
+.monto{display:flex;align-items:center;gap:10px}
+.monto input{flex:1}
+
+/* Envío */
+.envio{background:var(--oscuro);color:var(--claro);margin-top:56px;padding-bottom:env(safe-area-inset-bottom)}
+.envio .ancho{padding-block:64px 72px;display:grid;gap:20px;justify-items:start}
+.envio p{color:#C4C0B9;max-width:40em}
+.envio .botones{display:flex;flex-wrap:wrap;gap:12px;width:100%}
+.envio details{width:100%;max-width:44em}
+.envio summary{display:inline-flex;align-items:center;min-height:44px;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.envio pre{margin:8px 0 0;padding:18px;border:1px solid rgba(255,255,255,.2);border-radius:6px;font:15px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;-webkit-user-select:text}
+.envio .borrar{min-height:44px;padding:0;border:0;background:none;color:#C4C0B9;font:inherit;font-size:15px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+
+@media(max-width:480px){.envio .boton{width:100%}}
+@media(min-width:860px){
+  h3{font-size:24px}
+  .portada .ancho{padding-block:44px 48px}
+  .anotado,.q{grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:64px}
+  .anotado{padding-block:96px 72px}
+  .q{padding-block:48px}
+  .q header{position:sticky;top:76px}
+  .fotos{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .ops.largas{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pieza>.uno,.uno{max-width:420px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+/* En papel y en el PDF: todo a la vista y casillas para marcar */
+@page{size:Letter;margin:15mm 17mm 17mm;@bottom-left{content:"Briefing de contenido · NFG";font:8pt "Helvetica Neue",Helvetica,Arial,sans-serif;color:#6B6762}@bottom-right{content:counter(page);font:8pt "Helvetica Neue",Helvetica,Arial,sans-serif;color:#6B6762}}
+@page:first{margin:0;background:#0F0F0F;@bottom-left{content:none}@bottom-right{content:none}}
+@media print{
+  *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .web,.barra,.envio .botones,.envio details{display:none!important}
+  .pdf{display:block!important}
+  #primero[hidden],[data-fila][hidden]{display:grid!important}
+  .op[hidden]{display:inline-flex!important}
+  body{background:#fff;font-size:10pt;line-height:1.4}
+  .ancho{max-width:none;padding-inline:0}
+  .portada{height:11in}
+  .portada .ancho{min-height:100%;padding:19mm 17mm}
+  h1{font-size:40pt}h2{font-size:22pt}h3{font-size:12.5pt}
+  .portada .centro p{font-size:12.5pt;max-width:32em}
+  .etiqueta,.portada .cabeza{font-size:8pt}
+  .nota,.s,.campo{font-size:9.5pt}
+  .s small,.op small,.foto small{font-size:8.5pt}
+  .anotado,.q{display:block;padding-block:0 6mm;border:0}
+  .anotado{break-before:page}
+  .anotado>*+*{margin-top:4mm}
+  .anotado li{padding-block:2mm}
+  .parte{break-after:avoid;break-inside:avoid;padding-top:3mm}
+  .parte h2{margin-bottom:4mm}
+  .q{break-inside:avoid;border-top:1px solid var(--linea);padding-top:4mm}
+  .q header{break-after:avoid;margin-bottom:3mm;gap:2px}
+  .r,.r [data-g]{gap:2.4mm}
+  .r>[data-g]+[data-g]{margin-top:1mm}
+  .r>[data-g],.pieza{break-inside:avoid}
+  .ops,.ops.dos,.ops.largas,.uno{display:flex;flex-wrap:wrap;gap:1.6mm 6mm}
+  .op,.uno .op{display:inline-flex;align-items:flex-start;gap:2mm}
+  .op input,.foto input{position:static;flex:none;opacity:1;appearance:none;-webkit-appearance:none;width:3.6mm;height:3.6mm;margin:.4mm 0 0;border:1px solid #4a4640;border-radius:.6mm;background:#fff}
+  .op>span,.uno .op>span,.uno .op:first-child>span,.uno .op:last-child>span,.op input:checked+span,.op input:disabled+span{flex:none;display:block;min-height:0;padding:0;margin:0;border:0;background:none;color:var(--texto);font-size:10pt;text-align:left}
+  .op input:checked,.foto input:checked{background:var(--oscuro)}
+  .op small{display:inline;margin-left:1mm}
+  .fotos{grid-template-columns:repeat(6,minmax(0,1fr));gap:3mm}
+  .foto{display:flex;flex-wrap:wrap;gap:1.4mm 1.6mm;align-items:flex-start;align-content:flex-start}
+  .foto img{order:-1;border-radius:1mm;outline:0!important}
+  .foto span{flex:1;padding:0;font-size:8.5pt}
+  .foto small{font-size:7.5pt}
+  .foto::after{display:none}
+  .pieza{padding:2.2mm 3.5mm}
+  .pieza .si,.otra{display:grid!important;margin-top:0;padding-top:2.2mm;gap:2.2mm}
+  .otra{padding-top:0}
+  #p5{break-before:page;padding-bottom:0}
+  #p5 .r,#p5 [data-g],#p5 .si{gap:1.8mm}
+  .campo{gap:1.2mm}
+  .campo input,.campo textarea{min-height:0;height:7mm;padding:1mm 2mm;border-color:#8b857c;border-radius:.8mm;font-size:10pt}
+  .campo textarea{height:16mm;resize:none}
+  .campo ::placeholder{color:transparent}
+  .envio{background:none;color:inherit;margin:0;padding:0;break-inside:avoid;border-top:1px solid var(--linea)}
+  .envio .ancho{padding-block:5mm 0;gap:2mm}
+  .envio p{color:inherit}
+}
+</style>
+</head>
+<body>
+
+<section class="portada"><div class="ancho">
+  <div class="cabeza"><span>Briefing de contenido</span><span>NFG</span></div>
+  <div class="centro">
+    <h1>Primero me cuentas, <strong>después te propongo.</strong></h1>
+    <p>Juan, con tus respuestas armo el plan de contenido y su presupuesto. Solo entra lo que de verdad vamos a hacer: si algo no lo necesitas, marca «No» y queda fuera.</p>
+    <p class="web">Son 13 preguntas y casi todas se contestan tocando. <span id="guardan">Se guardan solas mientras avanzas y, al</span> final, me las mandas por WhatsApp.</p>
+    <p class="pdf">Son 13 preguntas. Rellénalas aquí mismo y devuélveme el archivo, o contéstame por WhatsApp con el número de cada una, escrito o en audio.</p>
+    <a class="boton web" href="#anotado">Empezar</a>
+  </div>
+  <p class="firma"><b>Nicola Niconania</b>Brand Manager · Consultor creativo</p>
+</div></section>
+
+<main>
+<section class="ancho anotado" id="anotado">
+  <div>
+    <p class="etiqueta" style="margin-bottom:12px">Lo que ya tengo anotado</p>
+    <h2>Esto no hace falta <strong>que lo repitas.</strong></h2>
+  </div>
+  <div class="r">
+    <ul>
+      <li>NFG va primero: negocios, empresas, escuelas y la ciudad.</li>
+      <li>WuandaCrafts y La Fartedá son sus hermanas. La Fartedá es algo más personal.</li>
+      <li>Quieres mostrar al equipo, no solo a ti.</li>
+      <li>Quieres grabar más instalaciones y hablar más en inglés, para llegarle a la gente de allá.</li>
+      <li>En los textos usamos «NFG». El logo y los colores de las tres marcas ya los tengo.</li>
+    </ul>
+    <label class="campo" data-extra="Cambió">¿Algo de esto cambió?<textarea name="cambio" placeholder="Si todo sigue igual, déjalo vacío"></textarea></label>
+  </div>
+</section>
+
+<div class="barra"><div class="ancho"><span id="avance" aria-live="polite">0 de 13</span><a href="#enviar">Enviar</a></div><i id="linea"></i></div>
+
+<div class="ancho">
+
+<div class="parte"><p class="etiqueta">Las cuentas</p></div>
+
+<section class="q" id="p1" data-n="1" data-t="Cuentas" role="group" aria-labelledby="t1">
+  <header><h3 id="t1"><b>1</b>¿Qué cuentas entran en el plan?</h3><p class="nota">Marca solo las que vas a mover.</p></header>
+  <div class="r"><div data-g="">
+    <div class="ops dos">
+      <label class="op"><input type="checkbox" name="cuentas"><span>NFG<small>@negrofartogroup</small></span></label>
+      <label class="op"><input type="checkbox" name="cuentas"><span>WuandaCrafts<small>@wuandacrafts</small></span></label>
+      <label class="op"><input type="checkbox" name="cuentas"><span>La Fartedá<small>@lafarteda</small></span></label>
+      <label class="op"><input type="checkbox" name="cuentas"><span>Tu cuenta personal<small>@negrofarto</small></span></label>
+    </div>
+    <div data-g="primero" id="primero" role="radiogroup" aria-labelledby="s1" hidden>
+      <p class="s" id="s1">¿Cuál va primero?</p>
+      <div class="ops">
+        <label class="op" data-cuenta="NFG"><input type="radio" name="primero"><span>NFG</span></label>
+        <label class="op" data-cuenta="WuandaCrafts"><input type="radio" name="primero"><span>WuandaCrafts</span></label>
+        <label class="op" data-cuenta="La Fartedá"><input type="radio" name="primero"><span>La Fartedá</span></label>
+        <label class="op" data-cuenta="Tu cuenta personal"><input type="radio" name="primero"><span>Tu cuenta personal</span></label>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<section class="q" id="p2" data-n="2" data-t="Metas" role="group" aria-labelledby="t2">
+  <header><h3 id="t2"><b>2</b>¿Qué quieres lograr primero?</h3><p class="nota" id="max2">Elige hasta dos.</p></header>
+  <div class="r"><div data-g="">
+    <div class="ops largas" data-max="2">
+      <label class="op"><input type="checkbox" name="metas"><span>Más cotizaciones para NFG</span></label>
+      <label class="op"><input type="checkbox" name="metas"><span>Llegar a empresas más grandes</span></label>
+      <label class="op"><input type="checkbox" name="metas"><span>Más pedidos en WuandaCrafts</span></label>
+      <label class="op"><input type="checkbox" name="metas"><span>Vender más de La Fartedá</span></label>
+      <label class="op"><input type="checkbox" name="metas"><span>Que más gente entre a la web</span></label>
+      <label class="op"><input type="checkbox" name="metas"><span>Más seguidores</span></label>
+      <label class="op"><input type="checkbox" name="metas" data-otra><span>Otra</span></label>
+    </div>
+    <div class="otra" data-g="cuál"><label class="campo">¿Cuál?<input type="text" name="meta-otra"></label></div>
+  </div></div>
+</section>
+
+<section class="q" id="p3" data-n="3" data-t="Idioma y redes" role="group" aria-labelledby="t3">
+  <header><h3 id="t3"><b>3</b>¿En qué idioma y en qué redes?</h3></header>
+  <div class="r">
+    <div data-g="NFG" data-fila="NFG" role="radiogroup" aria-labelledby="s3a"><p class="s" id="s3a">NFG</p>
+      <div class="uno"><label class="op"><input type="radio" name="idioma-nfg"><span>Español</span></label><label class="op"><input type="radio" name="idioma-nfg"><span>Inglés</span></label><label class="op"><input type="radio" name="idioma-nfg"><span>Los dos</span></label></div></div>
+    <div data-g="WuandaCrafts" data-fila="WuandaCrafts" role="radiogroup" aria-labelledby="s3b"><p class="s" id="s3b">WuandaCrafts</p>
+      <div class="uno"><label class="op"><input type="radio" name="idioma-wc"><span>Español</span></label><label class="op"><input type="radio" name="idioma-wc"><span>Inglés</span></label><label class="op"><input type="radio" name="idioma-wc"><span>Los dos</span></label></div></div>
+    <div data-g="La Fartedá" data-fila="La Fartedá" role="radiogroup" aria-labelledby="s3c"><p class="s" id="s3c">La Fartedá</p>
+      <div class="uno"><label class="op"><input type="radio" name="idioma-lf"><span>Español</span></label><label class="op"><input type="radio" name="idioma-lf"><span>Inglés</span></label><label class="op"><input type="radio" name="idioma-lf"><span>Los dos</span></label></div></div>
+    <div data-g="Tu cuenta personal" data-fila="Tu cuenta personal" role="radiogroup" aria-labelledby="s3d"><p class="s" id="s3d">Tu cuenta personal</p>
+      <div class="uno"><label class="op"><input type="radio" name="idioma-juan"><span>Español</span></label><label class="op"><input type="radio" name="idioma-juan"><span>Inglés</span></label><label class="op"><input type="radio" name="idioma-juan"><span>Los dos</span></label></div></div>
+    <div data-g="Redes"><p class="s">Redes</p>
+      <div class="ops">
+        <label class="op"><input type="checkbox" name="redes"><span>Instagram</span></label>
+        <label class="op"><input type="checkbox" name="redes"><span>TikTok</span></label>
+        <label class="op"><input type="checkbox" name="redes"><span>LinkedIn</span></label>
+        <label class="op"><input type="checkbox" name="redes"><span>YouTube</span></label>
+        <label class="op"><input type="checkbox" name="redes"><span>Facebook</span></label>
+      </div></div>
+  </div>
+</section>
+
+<div class="parte"><p class="etiqueta">Las piezas</p></div>
+
+<section class="q" id="p4" data-n="4" data-t="Más de esto" role="group" aria-labelledby="t4">
+  <header><h3 id="t4"><b>4</b>De lo que ya salió en tus cuentas, ¿de qué quieres más?</h3><p class="nota">Puedes marcar varias.</p></header>
+  <div class="r"><div data-g="">
+    <div class="fotos">
+      <label class="foto"><input type="checkbox" name="mas"><img src="img/instalacion.jpg" width="600" height="750" alt="Una persona en una escalera instala el letrero de SYNC"><span>Instalaciones<small>El letrero de SYNC</small></span></label>
+      <label class="foto"><input type="checkbox" name="mas"><img src="img/carrusel.jpg" width="600" height="750" alt="Portada del carrusel de ADA, con su logo"><span>Carruseles de clientes<small>ADA</small></span></label>
+      <label class="foto"><input type="checkbox" name="mas"><img src="img/producto.jpg" width="600" height="750" alt="Un adorno de Navidad con la foto de un perro"><span>Productos de cerca<small>El adorno con tu foto</small></span></label>
+      <label class="foto"><input type="checkbox" name="mas"><img src="img/render.jpg" width="600" height="750" alt="La web de NFG en un monitor y dos teléfonos sobre el césped"><span>Renders 3D<small>La web en el césped</small></span></label>
+      <label class="foto"><input type="checkbox" name="mas"><img src="img/mamon.jpg" width="600" height="750" alt="La camiseta Mamón tendida frente al mar"><span>Videos de producto<small>La camiseta Mamón</small></span></label>
+      <label class="foto"><input type="checkbox" name="mas"><img src="img/trend.jpg" width="600" height="750" alt="NFG Wrapped 2026"><span>Trends<small>NFG Wrapped 2026</small></span></label>
+    </div>
+  </div></div>
+</section>
+
+<section class="q" id="p5" data-n="5" data-t="Piezas" data-todas role="group" aria-labelledby="t5">
+  <header><h3 id="t5"><b>5</b>¿Qué piezas necesitas?</h3><p class="nota">Lo que marques en «No» no entra en el plan ni en el presupuesto. «Más adelante» lo dejo anotado.</p></header>
+  <div class="r">
+    <div class="pieza" data-g="Ideas y guiones" role="group" aria-labelledby="s5a">
+      <p class="s" id="s5a">Ideas y guiones<small>Qué grabar, qué decir y en qué orden.</small></p>
+      <div class="uno"><label class="op"><input type="radio" name="guiones"><span>No</span></label><label class="op"><input type="radio" name="guiones"><span>Más adelante</span></label><label class="op"><input type="radio" name="guiones"><span>Sí</span></label></div>
+    </div>
+    <div class="pieza" data-g="Edición de videos" role="group" aria-labelledby="s5b">
+      <p class="s" id="s5b">Edición de videos<small>Me mandas lo que grabaste y te lo devuelvo listo para publicar.</small></p>
+      <div class="uno"><label class="op"><input type="radio" name="edicion"><span>No</span></label><label class="op"><input type="radio" name="edicion"><span>Más adelante</span></label><label class="op"><input type="radio" name="edicion"><span>Sí</span></label></div>
+      <div class="si">
+        <div data-g="al mes"><p class="s">¿Cuántos al mes?</p><div class="ops"><label class="op"><input type="radio" name="edicion-n"><span>1 o 2</span></label><label class="op"><input type="radio" name="edicion-n"><span>3 o 4</span></label><label class="op"><input type="radio" name="edicion-n"><span>5 a 8</span></label><label class="op"><input type="radio" name="edicion-n"><span>Dime tú</span></label></div></div>
+        <div data-g="largo"><p class="s">¿De qué largo?</p><div class="ops"><label class="op"><input type="radio" name="edicion-l"><span>15 a 30 s</span></label><label class="op"><input type="radio" name="edicion-l"><span>Hasta 1 min</span></label><label class="op"><input type="radio" name="edicion-l"><span>Más largos</span></label><label class="op"><input type="radio" name="edicion-l"><span>Dime tú</span></label></div></div>
+      </div>
+    </div>
+    <div class="pieza" data-g="Diseños" role="group" aria-labelledby="s5c">
+      <p class="s" id="s5c">Diseños<small>Carruseles, posts e historias.</small></p>
+      <div class="uno"><label class="op"><input type="radio" name="disenos"><span>No</span></label><label class="op"><input type="radio" name="disenos"><span>Más adelante</span></label><label class="op"><input type="radio" name="disenos"><span>Sí</span></label></div>
+      <div class="si">
+        <div data-g="al mes"><p class="s">¿Cuántos al mes?</p><div class="ops"><label class="op"><input type="radio" name="disenos-n"><span>1 o 2</span></label><label class="op"><input type="radio" name="disenos-n"><span>3 o 4</span></label><label class="op"><input type="radio" name="disenos-n"><span>5 a 8</span></label><label class="op"><input type="radio" name="disenos-n"><span>Dime tú</span></label></div></div>
+        <div data-g="diseñadores"><p class="s">¿Y tus diseñadores?</p><div class="ops"><label class="op"><input type="radio" name="disenos-q"><span>Siguen con los carruseles</span></label><label class="op"><input type="radio" name="disenos-q"><span>Nos repartimos</span></label><label class="op"><input type="radio" name="disenos-q"><span>Todo pasa a este plan</span></label></div></div>
+      </div>
+    </div>
+    <div class="pieza" data-g="Renders y animación 3D" role="group" aria-labelledby="s5d">
+      <p class="s" id="s5d">Renders y animación 3D<small>Como el reel de la web.</small></p>
+      <div class="uno"><label class="op"><input type="radio" name="renders"><span>No</span></label><label class="op"><input type="radio" name="renders"><span>Más adelante</span></label><label class="op"><input type="radio" name="renders"><span>Sí</span></label></div>
+      <div class="si">
+        <div data-g="cuántos"><p class="s">¿Cuántos?</p><div class="ops"><label class="op"><input type="radio" name="renders-n"><span>1 al mes</span></label><label class="op"><input type="radio" name="renders-n"><span>2 al mes</span></label><label class="op"><input type="radio" name="renders-n"><span>Solo en lanzamientos</span></label><label class="op"><input type="radio" name="renders-n"><span>Dime tú</span></label></div></div>
+      </div>
+    </div>
+    <div class="pieza" data-g="Videos de producto" role="group" aria-labelledby="s5e">
+      <p class="s" id="s5e">Videos de producto<small>Como el de la camiseta Mamón.</small></p>
+      <div class="uno"><label class="op"><input type="radio" name="producto"><span>No</span></label><label class="op"><input type="radio" name="producto"><span>Más adelante</span></label><label class="op"><input type="radio" name="producto"><span>Sí</span></label></div>
+      <div class="si">
+        <div data-g="cuántos"><p class="s">¿Cuántos?</p><div class="ops"><label class="op"><input type="radio" name="producto-n"><span>1 al mes</span></label><label class="op"><input type="radio" name="producto-n"><span>2 al mes</span></label><label class="op"><input type="radio" name="producto-n"><span>Solo en lanzamientos</span></label><label class="op"><input type="radio" name="producto-n"><span>Dime tú</span></label></div></div>
+      </div>
+    </div>
+    <div data-g="Falta" data-opcional><label class="campo">¿Falta algo que esperabas ver aquí?<input type="text" name="falta"></label></div>
+  </div>
+</section>
+
+<div class="parte"><p class="etiqueta">El material</p></div>
+
+<section class="q" id="p6" data-n="6" data-t="Quién graba" role="group" aria-labelledby="t6">
+  <header><h3 id="t6"><b>6</b>¿Quién puede grabar?</h3><p class="nota">Con el teléfono sirve.</p></header>
+  <div class="r">
+    <div data-g="Graba"><div class="ops">
+      <label class="op"><input type="checkbox" name="graba"><span>Yo</span></label>
+      <label class="op"><input type="checkbox" name="graba"><span>Alguien más, en Miami</span></label>
+      <label class="op"><input type="checkbox" name="graba"><span>Mi socia, en Cartagena</span></label>
+      <label class="op"><input type="checkbox" name="graba" data-solo><span>Nadie por ahora</span></label>
+    </div></div>
+    <div data-g="Trabajos al mes"><p class="s">¿Cuántos trabajos al mes se pueden grabar?<small>Instalaciones, producción o entregas.</small></p><div class="ops">
+      <label class="op"><input type="radio" name="trabajos"><span>1 o 2</span></label>
+      <label class="op"><input type="radio" name="trabajos"><span>3 a 5</span></label>
+      <label class="op"><input type="radio" name="trabajos"><span>Más de 5</span></label>
+      <label class="op"><input type="radio" name="trabajos"><span>No sé</span></label>
+    </div></div>
+  </div>
+</section>
+
+<section class="q" id="p7" data-n="7" data-t="En cámara" role="group" aria-labelledby="t7">
+  <header><h3 id="t7"><b>7</b>¿Quién puede salir en cámara?</h3><p class="nota">Puedes marcar varias.</p></header>
+  <div class="r"><div data-g=""><div class="ops">
+    <label class="op"><input type="checkbox" name="camara"><span>Yo, trabajando</span></label>
+    <label class="op"><input type="checkbox" name="camara"><span>Yo, hablando a la cámara</span></label>
+    <label class="op"><input type="checkbox" name="camara"><span>Solo mi voz</span></label>
+    <label class="op"><input type="checkbox" name="camara"><span>Alguien más del equipo</span></label>
+    <label class="op"><input type="checkbox" name="camara"><span>Mis clientes</span></label>
+    <label class="op"><input type="checkbox" name="camara" data-solo><span>Nadie: solo el trabajo</span></label>
+  </div></div></div>
+</section>
+
+<section class="q" id="p8" data-n="8" data-t="Material guardado" role="group" aria-labelledby="t8">
+  <header><h3 id="t8"><b>8</b>¿Qué tienes ya guardado?</h3><p class="nota">Lo que no se ha publicado también sirve.</p></header>
+  <div class="r">
+    <div data-g="Tengo"><div class="ops">
+      <label class="op"><input type="checkbox" name="guardado"><span>Videos de instalaciones</span></label>
+      <label class="op"><input type="checkbox" name="guardado"><span>Fotos de productos</span></label>
+      <label class="op"><input type="checkbox" name="guardado"><span>Antes y después</span></label>
+      <label class="op"><input type="checkbox" name="guardado"><span>Testimonios de clientes</span></label>
+      <label class="op"><input type="checkbox" name="guardado" data-solo><span>Casi nada</span></label>
+    </div></div>
+    <div data-g="Enlace" data-opcional><label class="campo">Si está en Drive, pega el enlace<input type="text" inputmode="url" name="drive" autocapitalize="off" autocomplete="off" spellcheck="false"></label></div>
+  </div>
+</section>
+
+<div class="parte"><p class="etiqueta">El estilo</p></div>
+
+<section class="q" id="p9" data-n="9" data-t="Referencias" role="group" aria-labelledby="t9">
+  <header><h3 id="t9"><b>9</b>¿Qué cuentas o videos te gustan?</h3><p class="nota">Hasta tres, y dime qué te gusta de cada uno.</p></header>
+  <div class="r">
+    <div data-g="1" data-opcional><label class="campo"><input type="text" name="ref1" aria-label="Primera referencia" placeholder="@cuenta o enlace, y qué te gusta"></label></div>
+    <div data-g="2" data-opcional><label class="campo"><input type="text" name="ref2" aria-label="Segunda referencia" placeholder="@cuenta o enlace, y qué te gusta"></label></div>
+    <div data-g="3" data-opcional><label class="campo"><input type="text" name="ref3" aria-label="Tercera referencia" placeholder="@cuenta o enlace, y qué te gusta"></label></div>
+  </div>
+</section>
+
+<section class="q" id="p10" data-n="10" data-t="No quiero" role="group" aria-labelledby="t10">
+  <header><h3 id="t10"><b>10</b>¿Qué no quieres en tu contenido?</h3></header>
+  <div class="r"><div data-g=""><div class="ops">
+    <label class="op"><input type="checkbox" name="noquiero"><span>Trends</span></label>
+    <label class="op"><input type="checkbox" name="noquiero"><span>Groserías</span></label>
+    <label class="op"><input type="checkbox" name="noquiero"><span>Doble sentido</span></label>
+    <label class="op"><input type="checkbox" name="noquiero"><span>Precios</span></label>
+    <label class="op"><input type="checkbox" name="noquiero"><span>Caras de clientes</span></label>
+    <label class="op"><input type="checkbox" name="noquiero" data-otra><span>Otra cosa</span></label>
+    <label class="op"><input type="checkbox" name="noquiero" data-solo><span>Todo se puede</span></label>
+  </div>
+  <div class="otra" data-g="cuál"><label class="campo">¿Cuál?<input type="text" name="noquiero-otra"></label></div></div></div>
+</section>
+
+<div class="parte"><p class="etiqueta">El trabajo</p></div>
+
+<section class="q" id="p11" data-n="11" data-t="Inicio y fechas" role="group" aria-labelledby="t11">
+  <header><h3 id="t11"><b>11</b>¿Cuándo empezamos y qué fechas vienen?</h3></header>
+  <div class="r">
+    <div data-g="Empezamos" role="radiogroup" aria-labelledby="s11a"><p class="s" id="s11a">Empezamos en</p>
+      <div class="uno"><label class="op"><input type="radio" name="inicio"><span>Enero</span></label><label class="op"><input type="radio" name="inicio"><span>Febrero</span></label><label class="op"><input type="radio" name="inicio"><span>Más adelante</span></label></div></div>
+    <div data-g="Fechas"><p class="s">Fechas que quieres aprovechar</p><div class="ops">
+      <label class="op"><input type="checkbox" name="fechas" value="Carnaval"><span>Carnaval<small>6 al 9 de febrero</small></span></label>
+      <label class="op"><input type="checkbox" name="fechas" value="San Valentín"><span>San Valentín<small>14 de febrero</small></span></label>
+      <label class="op"><input type="checkbox" name="fechas" value="Día de la Mujer"><span>Día de la Mujer<small>8 de marzo</small></span></label>
+      <label class="op"><input type="checkbox" name="fechas" value="Día de la Madre"><span>Día de la Madre<small>9 de mayo</small></span></label>
+      <label class="op"><input type="checkbox" name="fechas" data-otra><span>Un diseño nuevo de La Fartedá</span></label>
+      <label class="op"><input type="checkbox" name="fechas" data-otra><span>Una feria o un evento</span></label>
+    </div>
+    <div class="otra" data-g="cuál"><label class="campo">¿Cuál y cuándo?<input type="text" name="fechas-otra"></label></div></div>
+  </div>
+</section>
+
+<section class="q" id="p12" data-n="12" data-t="Quién hace qué" data-todas role="group" aria-labelledby="t12">
+  <header><h3 id="t12"><b>12</b>¿Quién hace qué?</h3><p class="nota">Para que quede claro desde el principio.</p></header>
+  <div class="r">
+    <div data-g="Aprueba" role="radiogroup" aria-labelledby="s12a"><p class="s" id="s12a">Aprobar las piezas</p>
+      <div class="uno"><label class="op"><input type="radio" name="aprueba"><span>Yo</span></label><label class="op"><input type="radio" name="aprueba"><span>Yo y mi socia</span></label><label class="op"><input type="radio" name="aprueba"><span>Otra persona</span></label></div></div>
+    <div data-g="Publica" role="radiogroup" aria-labelledby="s12b"><p class="s" id="s12b">Publicarlas</p>
+      <div class="uno"><label class="op"><input type="radio" name="publica"><span>Yo</span></label><label class="op"><input type="radio" name="publica"><span>Alguien más</span></label><label class="op"><input type="radio" name="publica"><span>Aún no sé</span></label></div></div>
+    <div data-g="Contesta mensajes" role="radiogroup" aria-labelledby="s12c"><p class="s" id="s12c">Contestar mensajes y comentarios</p>
+      <div class="uno"><label class="op"><input type="radio" name="contesta"><span>Yo</span></label><label class="op"><input type="radio" name="contesta"><span>Alguien más</span></label><label class="op"><input type="radio" name="contesta"><span>Aún no sé</span></label></div></div>
+    <div data-g="Revisa en" role="radiogroup" aria-labelledby="s12d"><p class="s" id="s12d">¿Cuánto necesitas para revisar una pieza?</p>
+      <div class="uno"><label class="op"><input type="radio" name="revisa"><span>El mismo día</span></label><label class="op"><input type="radio" name="revisa"><span>1 o 2 días</span></label><label class="op"><input type="radio" name="revisa"><span>Una semana</span></label></div></div>
+  </div>
+</section>
+
+<section class="q" id="p13" data-n="13" data-t="Presupuesto" role="group" aria-labelledby="t13">
+  <header><h3 id="t13"><b>13</b>¿Con qué presupuesto cuentas?</h3><p class="nota">Así te propongo algo de ese tamaño, sin cosas de más.</p></header>
+  <div class="r">
+    <div data-g="Al mes"><label class="campo">Al mes, en dólares<span class="monto">USD <input type="text" inputmode="numeric" name="monto" data-antes="USD " autocomplete="off"></span></label>
+      <div class="ops"><label class="op"><input type="checkbox" name="propon"><span>Prefiero que me propongas</span></label></div></div>
+    <div data-g="Trabajamos" role="radiogroup" aria-labelledby="s13b"><p class="s" id="s13b">¿Cómo prefieres trabajar?</p><div class="ops">
+      <label class="op"><input type="radio" name="modo"><span>Un plan mensual</span></label>
+      <label class="op"><input type="radio" name="modo"><span>Por pieza, cuando la necesite</span></label>
+      <label class="op"><input type="radio" name="modo"><span>Dime tú</span></label>
+    </div></div>
+    <div data-g="Anuncios" role="radiogroup" aria-labelledby="s13c"><p class="s" id="s13c">¿Vas a pagar anuncios con estos videos?<small>Cambia la licencia de la música.</small></p>
+      <div class="uno"><label class="op"><input type="radio" name="anuncios"><span>Sí</span></label><label class="op"><input type="radio" name="anuncios"><span>No</span></label><label class="op"><input type="radio" name="anuncios"><span>No sé</span></label></div></div>
+  </div>
+</section>
+
+<section class="q" id="mas">
+  <header><h3 id="tm">¿Algo más que deba saber?</h3></header>
+  <div class="r"><label class="campo" data-extra="Algo más"><textarea name="mas-algo" aria-labelledby="tm" placeholder="Por ejemplo, qué te preguntan siempre tus clientes"></textarea></label></div>
+</section>
+</div>
+</main>
+
+<section class="envio" id="enviar"><div class="ancho">
+  <h2 class="web">Mándame <strong>tus respuestas.</strong></h2>
+  <p class="web" id="falta" aria-live="polite"></p>
+  <div class="botones">
+    <a class="boton" id="wa" href="https://wa.me/" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+    <button class="boton linea" id="copiar" type="button">Copiar respuestas</button>
+  </div>
+  <p class="web" id="aviso" aria-live="polite">Se abre WhatsApp con todo escrito: elige mi chat y envíalo. Lo que prefieras contar en audio, mándamelo ahí mismo con el número de la pregunta.</p>
+  <details><summary>Ver el mensaje</summary><pre id="mensaje"></pre></details>
+  <button class="borrar web" id="borrar" type="button">Borrar mis respuestas</button>
+  <p class="pdf">Cuando termines, guarda el archivo y mándamelo por WhatsApp. Lo que prefieras contar en audio, mándamelo ahí mismo con el número de la pregunta.</p>
+</div></section>
+
+<script>
+{
+  const CLAVE = 'briefing-nfg-1';
+  const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const marca = (e) => /checkbox|radio/.test(e.type);
+  // El valor de cada opción es su propio texto (sin la línea pequeña): así no se escribe dos veces.
+  for (const e of $$('.op input, .foto input')) if (!e.hasAttribute('value')) e.value = $('span', e.parentElement).firstChild.textContent.trim();
+  const campos = $$('main input, main textarea'), preguntas = $$('.q[data-n]');
+
+  // Guardar en el teléfono de quien contesta (si el navegador no deja, la página sigue funcionando)
+  let guarda = true;
+  const leido = (() => { try { return JSON.parse(localStorage.getItem(CLAVE)) || {}; } catch { return {}; } })();
+  for (const e of campos) if (marca(e)) e.checked = [].concat(leido[e.name] || []).includes(e.value); else e.value = leido[e.name] || '';
+  const guardar = () => {
+    const d = {};
+    for (const e of campos) if (marca(e)) { if (e.checked) (d[e.name] ??= []).push(e.value); } else if (e.value.trim()) d[e.name] = e.value;
+    try { localStorage.setItem(CLAVE, JSON.stringify(d)); } catch { guarda = false; }
+  };
+
+  // Lo que se muestra según lo marcado
+  const mostrar = () => {
+    const cuentas = $$('[name=cuentas]:checked').map((e) => e.value);
+    $('#primero').hidden = cuentas.length < 2;
+    for (const e of $$('[data-cuenta]')) e.hidden = !cuentas.includes(e.dataset.cuenta);
+    for (const e of $$('[data-fila]')) e.hidden = cuentas.length > 0 && !cuentas.includes(e.dataset.fila);
+    for (const g of $$('[data-max]')) {
+      const lleno = $$(':checked', g).length >= +g.dataset.max;
+      for (const e of $$('input', g)) e.disabled = lleno && !e.checked;
+      $('#max2').textContent = lleno ? 'Ya van dos. Para cambiar, quita una.' : 'Elige hasta dos.';
+    }
+  };
+
+  // Leer las respuestas: cada [data-g] es una línea; los grupos de adentro van entre paréntesis
+  const visible = (e) => e.getClientRects().length > 0;
+  const valores = (g) => $$('input, textarea', g).filter((e) => e.closest('[data-g]') === g && visible(e) && (marca(e) ? e.checked : e.value.trim())).map((e) => (e.dataset.antes || '') + e.value.trim());
+  const linea = (g) => {
+    const v = valores(g).join(', ');
+    const x = $$('[data-g]', g).map((h) => [h.dataset.g, valores(h).join(', ')]).filter(([, t]) => t).map(([n, t]) => `${n}: ${t}`).join(' · ');
+    return v && x ? `${v} (${x})` : v || x;
+  };
+  const grupos = (q) => $$('[data-g]', q).filter((g) => !g.parentElement.closest('[data-g]') && visible(g));
+  const lista = (q) => { const t = grupos(q).filter((g) => !g.hasAttribute('data-opcional')).map(linea); return q.hasAttribute('data-todas') ? t.every(Boolean) : grupos(q).some(linea); };
+  const mensaje = () => {
+    const extra = (n) => { const e = $(`[data-extra="${n}"] textarea`); return e.value.trim() ? [`*${n}:* ${e.value.trim()}`] : []; };
+    const cuerpo = preguntas.map((q) => {
+      const gs = grupos(q), cabeza = `*${q.dataset.n}. ${q.dataset.t}:*`;
+      if (!gs.some(linea)) return `${cabeza} sin responder`;
+      if (gs.length === 1) return `${cabeza} ${linea(gs[0])}`;
+      return [cabeza, ...gs.map((g) => [g, linea(g)]).filter(([g, t]) => t || !g.hasAttribute('data-opcional')).map(([g, t]) => `• ${g.dataset.g}: ${t || 'sin responder'}`)].join('\n');
+    });
+    return ['*Briefing de contenido · NFG*', '', ...extra('Cambió'), ...cuerpo, ...extra('Algo más')].join('\n');
+  };
+
+  const juntar = (n) => n.length > 1 ? `${n.slice(0, -1).map((x) => `la ${x}`).join(', ')} y la ${n.at(-1)}` : `la ${n[0]}`;
+  const pintar = () => {
+    mostrar();
+    const faltan = preguntas.filter((q) => !lista(q)).map((q) => q.dataset.n), van = preguntas.length - faltan.length, texto = mensaje();
+    $('#avance').textContent = `${van} de ${preguntas.length}`;
+    $('#linea').style.width = `${100 * van / preguntas.length}%`;
+    $('#falta').textContent = !faltan.length ? 'Están las 13.' : van === 0 ? 'Todavía no has contestado ninguna.'
+      : `Te falta${faltan.length > 1 ? 'n' : ''} ${faltan.length > 4 ? `${faltan.length} preguntas` : juntar(faltan)}. También puedes mandarlo así y lo hablamos.`;
+    $('#mensaje').textContent = texto;
+    $('#wa').href = `https://wa.me/?text=${encodeURIComponent(texto)}`;
+  };
+
+  const copiar = async () => {
+    const t = mensaje();
+    try { await navigator.clipboard.writeText(t); return true; } catch { /* sin permiso: se prueba a la antigua */ }
+    const a = Object.assign(document.createElement('textarea'), { value: t, readOnly: true });
+    a.style.cssText = 'position:fixed;top:0;opacity:0'; document.body.append(a); a.select();
+    let ok = false; try { ok = document.execCommand('copy'); } catch { /* no se pudo */ }
+    a.remove(); return ok;
+  };
+  const avisar = (ok, bien) => { $('#aviso').textContent = ok ? bien : 'No se pudo copiar. Abre «Ver el mensaje», mantén el dedo sobre el texto y cópialo.'; if (!ok) $('details').open = true; };
+
+  document.addEventListener('change', (ev) => {
+    const e = ev.target;
+    if (e.type === 'checkbox' && e.checked) { // «Nadie», «Casi nada»… no van con las demás
+      const grupo = $$(`[name="${e.name}"]`);
+      for (const o of grupo) if (o !== e && (e.hasAttribute('data-solo') || o.hasAttribute('data-solo'))) o.checked = false;
+    }
+  });
+  for (const t of ['input', 'change']) document.addEventListener(t, () => { guardar(); pintar(); });
+  $('#copiar').addEventListener('click', async () => avisar(await copiar(), 'Copiado. Pégalo en mi chat de WhatsApp.'));
+  $('#wa').addEventListener('click', async (ev) => {
+    if ($('#wa').href.length < 8000) return;
+    ev.preventDefault(); // demasiado largo para el enlace: se comparte o se copia
+    if (navigator.share) { try { await navigator.share({ text: mensaje() }); return; } catch (x) { if (x.name === 'AbortError') return; } }
+    avisar(await copiar(), 'Es muy largo para abrirlo solo, así que lo copié. Pégalo en mi chat de WhatsApp.');
+  });
+  $('#borrar').addEventListener('click', (ev) => {
+    const b = ev.currentTarget;
+    if (!b.dataset.seguro) { b.dataset.seguro = 1; b.textContent = '¿Seguro? Toca otra vez para borrar todo'; return; }
+    for (const e of campos) if (marca(e)) e.checked = false; else e.value = '';
+    delete b.dataset.seguro; b.textContent = 'Respuestas borradas';
+    guardar(); pintar();
+  });
+
+  guardar(); pintar();
+  if (!guarda) $('#guardan').textContent = 'Al';
+}
+</script>
+</body>
+</html>

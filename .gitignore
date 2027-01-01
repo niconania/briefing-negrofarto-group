@@ -1,0 +1,7 @@
+# Solo sale lo que está en esta lista
+*
+!.gitignore
+!.nojekyll
+!index.html
+!img/
+!img/*.jpg
